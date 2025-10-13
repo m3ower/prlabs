@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my files</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            background: #fafafa;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        header {
+            margin-bottom: 40px;
+        }
+
+        img {
+            max-width: 120px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+
+        .subtitle {
+            color: #6c757d;
+            font-size: 15px;
+        }
+
+        .files {
+            background: white;
+            border-radius: 12px;
+            padding: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .file-item {
+            padding: 14px 16px;
+            border-bottom: 1px solid #f0f0f0;
+            transition: background 0.15s ease;
+        }
+
+        .file-item:last-child {
+            border-bottom: none;
+        }
+
+        .file-item:hover {
+            background: #f8f9fa;
+        }
+
+        .file-item a {
+            text-decoration: none;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .file-item a:hover {
+            color: #0066cc;
+        }
+
+        .file-icon {
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+        }
+
+        .file-name {
+            font-size: 15px;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #95a5a6;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="doggo.png" alt="logo">
+        <h1>my files</h1>
+        <p class="subtitle">some pdfs i thought were useful</p>
+    </header>
+
+    <div class="files">
+        <div class="file-item">
+            <a href="/1.0.5-packet-tracer---logical-and-physical-mode-exploration.pdf">
+                <span class="file-icon">📄</span>
+                <span class="file-name">1.0.5-packet-tracer---logical-and-physical-mode-exploration.pdf</span>
+            </a>
+        </div>
+        <div class="file-item">
+            <a href="/DAS_report_team_13%20(2).pdf">
+                <span class="file-icon">📄</span>
+                <span class="file-name">DAS_report_team_13 (2).pdf</span>
+            </a>
+        </div>
+        <div class="file-item">
+            <a href="/docker_tutorial.pdf">
+                <span class="file-icon">📄</span>
+                <span class="file-name">docker_tutorial.pdf</span>
+            </a>
+        </div>
+        <div class="file-item">
+            <a href="/networking_fundamentals.pdf">
+                <span class="file-icon">📄</span>
+                <span class="file-name">networking_fundamentals.pdf</span>
+            </a>
+        </div>
+        <div class="file-item">
+            <a href="/subdirectory/">
+                <span class="file-icon">📁</span>
+                <span class="file-name">subdirectory/</span>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>http file server</p>
+    </footer>
+</body>
+</html>
