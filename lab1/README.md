@@ -513,17 +513,17 @@ I used my phone connected to the same wifi to test this
 1. **Your IP Address** 
 ![ip](screenshots/ip.png)
 2. **Phone browser with your server** 
-![ip](screenshots/homepage.png)
+![server](screenshots/homepage.png)
 4. **PNG opened on phone**
-![ip](screenshots/pngopen.png)
+![pngo](screenshots/pngopen.png)
 5. **Subdirectory listing on phone**
-![ip](screenshots/subdirectory.png)
+![sub](screenshots/subdirectory.png)
 6. **Index.html on phone**
-![ip](screenshots/indexphone.png)
+![indexph](screenshots/indexphone.png)
 7. **PDF opened on phone**
-![ip](screenshots/pdfopen.png)
+![pdfo](screenshots/pdfopen.png)
 8. **Downloaded file on phone**
-![ip](screenshots/pngsaved.png)
+![pngd](screenshots/pngsaved.png)
 
 ---
 
