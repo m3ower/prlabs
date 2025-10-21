@@ -1,10 +1,12 @@
-#!/usr/bin/env python3
 import socket
 import os
 import sys
 import mimetypes
+import time
 from urllib.parse import unquote
 from datetime import datetime
+
+SIMULATE_WORK_S = float(os.getenv("SIMULATE_WORK_S", "0"))
 
 
 class HTTPServer:
@@ -23,6 +25,7 @@ class HTTPServer:
 
         print(f"Server started on {self.host}:{self.port}")
         print(f"Serving directory: {self.directory}")
+        print(f"Simulate work delay: {SIMULATE_WORK_S}s")
 
         while True:
             try:
@@ -63,6 +66,9 @@ class HTTPServer:
             if method != 'GET':
                 self.send_response(client_socket, 405, b"Method Not Allowed")
                 return
+
+            if SIMULATE_WORK_S > 0:
+                time.sleep(SIMULATE_WORK_S)
 
             self.serve_path(client_socket, path)
 

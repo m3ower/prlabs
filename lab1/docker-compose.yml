@@ -1,14 +1,30 @@
-version: '3.8'
+version: "3.9"
 
 services:
-  fileserver:
+  lab1:
     build: .
+    container_name: http_fileserver_lab1
     ports:
       - "8000:8000"
     volumes:
       - ./content:/app/content:ro
       - ./server.py:/app/server.py:ro
-      - ./client.py:/app/client.py:ro
     command: python server.py /app/content
-    container_name: http_fileserver
-    restart: unless-stopped
+    environment:
+      - SIMULATE_WORK_S=1.0
+
+  lab2:
+    build: .
+    container_name: http_fileserver_lab2
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./content:/app/content:ro
+      - ./server_mt.py:/app/server_mt.py:ro
+    command: python server_mt.py /app/content
+    environment:
+      - POOL_SIZE=16
+      - SIMULATE_WORK_S=1.0
+      - THREAD_POOL_SIZE=10
+      - RATE_LIMIT_RPS=5
+      - NAIVE_COUNTER=0
